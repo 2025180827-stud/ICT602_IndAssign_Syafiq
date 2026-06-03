@@ -18,7 +18,7 @@ public class AboutActivity extends AppCompatActivity {
 
         // Deploy Implicit Web routing intent engine
         tvGithubLinkClickable.setOnClickListener(v -> {
-            String trackingUrl = "https://github.com/amirulzulkifli/tnb-calculator";
+            String trackingUrl = "https://github.com/2025180827-stud/ICT602_IndAssign_Syafiq.git";
 
             try {
                 Intent webBrowserIntent = new Intent(Intent.ACTION_VIEW);
