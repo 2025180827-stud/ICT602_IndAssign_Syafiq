@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAF9F6"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingHorizontal="18dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="24dp">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="55dp"
+            app:cardElevation="3dp">
+
+            <ImageView
+                android:id="@+id/ivStudentPic"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/profile_pic"
+                android:contentDescription="Developer Profile Picture"/>
+
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Muhammad Syafiq Bin Mohd Nazri"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/secondary_brand_dark"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student ID: 2025180827"
+            android:textSize="14sp"
+            android:textColor="@color/text_dark_charcoal"
+            android:layout_marginTop="2dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Course: ICT602 Mobile Application Development"
+            android:textSize="14sp"
+            android:textColor="@color/text_dark_charcoal"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="24dp"
+            android:gravity="center"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="How to Use the App"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:textColor="@color/secondary_brand_dark"
+                    android:layout_marginBottom="12dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="1. Select the bill month from the drop-down menu."
+                    android:textColor="@color/text_dark_charcoal"
+                    android:textSize="14sp"
+                    android:layout_marginBottom="12dp"
+                    android:lineSpacingMultiplier="1.2"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="2. Enter your total electricity unit usage (between 1 and 1000 kWh)."
+                    android:textColor="@color/text_dark_charcoal"
+                    android:textSize="14sp"
+                    android:layout_marginBottom="12dp"
+                    android:lineSpacingMultiplier="1.2"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="3. Adjust the slider to apply a rebate percentage from 0% to 5%."
+                    android:textColor="@color/text_dark_charcoal"
+                    android:textSize="14sp"
+                    android:layout_marginBottom="12dp"
+                    android:lineSpacingMultiplier="1.2"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="4. Tap 'Estimate My Bill' to instantly view your estimated costs."
+                    android:textColor="@color/text_dark_charcoal"
+                    android:textSize="14sp"
+                    android:layout_marginBottom="12dp"
+                    android:lineSpacingMultiplier="1.2"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="5. Tap 'Save to Bill History' to store the estimation bill on your device."
+                    android:textColor="@color/text_dark_charcoal"
+                    android:textSize="14sp"
+                    android:layout_marginBottom="12dp"
+                    android:lineSpacingMultiplier="1.2"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="6. View, change, or delete your saved bills anytime by selecting them from your Saved Bill History list."
+                    android:textColor="@color/text_dark_charcoal"
+                    android:textSize="14sp"
+                    android:lineSpacingMultiplier="1.2"/>
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/tvGithubLinkClickable"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💜 View Source Code on GitHub"
+            android:textColor="@color/primary_brand_purple"
+            android:textStyle="bold|italic"
+            android:textSize="14sp"
+            android:padding="12dp"
+            android:layout_marginBottom="40dp"
+            android:background="?android:attr/selectableItemBackground"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="© 2026 Muhammad Syafiq Mohd Nazri. All Academic Rights Reserved."
+            android:textSize="11sp"
+            android:textColor="#888888"
+            android:layout_marginBottom="10dp"
+            android:textAlignment="center"/>
+
+    </LinearLayout>
+
+</ScrollView>

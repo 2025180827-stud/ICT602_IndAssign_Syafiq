@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.github.com/tools">
+    <style name="Theme.ElectricityEstimator" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/primary_brand_purple</item>
+        <item name="colorPrimaryVariant">@color/secondary_brand_dark</item>
+        <item name="colorSecondary">@color/accent_brand_plum</item>
+
+        <item name="android:windowBackground">@color/canvas_off_white</item>
+    </style>
+
+    <style name="Theme.ElectricityEstimator.NoActionBar" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>
